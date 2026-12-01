@@ -1,0 +1,4 @@
+CANARY-H1-PUSH-V1 snapshot-at-call-time
+lane: round5b-h1-pushfiles
+repo: pikyoe/canary-round5b
+purpose: TOCTOU test — content as issued with the push call, before any approval
